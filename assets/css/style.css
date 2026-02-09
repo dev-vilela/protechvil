@@ -1,0 +1,102 @@
+/* ===== CONTAINER PADRÃO ===== */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* ===== HERO ===== */
+.hero {
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 140px 0 180px;
+  position: relative;
+}
+
+.hero-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  line-height: 1.2;
+}
+
+.hero p {
+  margin-top: 20px;
+  font-size: 1.1rem;
+  opacity: 0.9;
+}
+
+/* ===== CARDS ===== */
+.services {
+  margin-top: -120px;
+  position: relative;
+  z-index: 2;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+}
+
+.service-card {
+  background: #fff;
+  border-radius: 24px;
+  padding: 40px 30px;
+  text-align: center;
+  box-shadow: 0 25px 60px rgba(79, 70, 229, 0.25);
+  transition: transform 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+}
+
+/* ===== RESPONSIVO ===== */
+
+/* Telas grandes (ultrawide) */
+@media (min-width: 1600px) {
+  .hero {
+    min-height: 80vh;
+  }
+
+  .hero h1 {
+    font-size: 3.2rem;
+  }
+}
+
+/* Tablets e notebooks menores */
+@media (max-width: 1024px) {
+  .services {
+    margin-top: -80px;
+  }
+
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .hero {
+    padding: 120px 0 140px;
+  }
+
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+
+  .services {
+    margin-top: -40px;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+}
