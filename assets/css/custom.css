@@ -51,26 +51,32 @@
 
 .welcome-area {
   position: relative;
-  min-height: 100vh; /* ocupa a tela inteira */
+  min-height: 100vh;
   display: flex;
-  align-items: center; /* centraliza verticalmente */
-  justify-content: center;
-  padding-top: 120px; /* espaço pro header */
-  padding-bottom: 120px;
+  align-items: center;
+  background: url("../images/bg-processos.png") center/cover no-repeat;
+}
+
+.welcome-area::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(5, 22, 48, 0.75);
 }
 
 .welcome-area .header-text {
-  width: 100%;
-  text-align: center;
-  margin-top: 0 !important;
-  
+  position: relative;
   z-index: 2;
+  text-align: left;
 }
 
 .welcome-area h1 {
-  margin-bottom: 20px;
-  color: #ffffff;
+  font-size: 52px;
+  line-height: 1.2;
+  font-weight: 700;
 }
+
+
 
 .welcome-area p {
   margin-bottom: 30px;
